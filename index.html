@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mr. Rugs Hungary – Egyedi kézzel készített szőnyegek</title>
+  <meta name="description" content="Limitált, kézzel készített gamer, anime és geek stílusú egyedi szőnyegek. Nem tömegcikk. Statement darab." />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Inter:wght@300;400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  
+</head>
+<body>
+  <nav class="top-menu">
+   <div class="container">
+  <a href="https://www.facebook.com/mrrugshungary" target="_blank" rel="noopener">Facebook</a>
+  <a href="https://www.tiktok.com/@mr.rugs_hungary" target="_blank" rel="noopener">TikTok</a>
+  <a href="https://www.instagram.com/mr.rugs_hungary/" target="_blank" rel="noopener">Instagram</a>
+  </div>
+</nav>
+
+  <header>
+    <div class="hero">
+      <h1>Egyedi gamer & anime  szőnyegek – Havonta max. 3-4 rendelés!</h1>
+     <H2>⚠️ Csak néhány darab készül havonta – Ne maradj le az egyedi szőnyegedről!</h2>
+      <h3 style="color: #00ff99; font-weight: 700;">🟢 Már csak 2 hely maradt – foglald le most!</h3>
+    </div>
+	<a href="#renmenet" class="cta" style="background-color:#00ff99; color:#000; font-weight:700; padding:1rem 2rem; display:inline-block; margin-top:1rem; border-radius:5px; text-transform:uppercase;">Rendelj most – limitált helyek</a>
+   <div class="scroll-hint">
+    <span></span>
+  </div>
+  </header>
+
+  <section>
+    <h2 class="section-title">Mit kapsz pontosan?</h2>
+    <p style="max-width:800px; margin-bottom:2.5rem; opacity: 0.9; color: #00fff0;">
+      A Mr. Rugs Hungary nem lakberendezési kiegészítőket gyárt. Egyedi, kézzel készített szőnyegeket készítek azoknak, akik a gamer, anime és street art kultúrát nem csak nézik – hanem benne élnek.
+    </p>
+
+    <h2 class="section-title">Miért Mr. Rugs Hungary?</h2>
+
+    <div class="features">
+      <div class="feature">
+        <h3>100% kézi munka</h3>
+        <p>Minden egyes szőnyeg nulláról készül, gépi tömeggyártás nélkül.</p>
+      </div>
+      <div class="feature">
+        <h3>Geek kultúra</h3>
+        <p>Gamer, anime, street art és popkultúra – nem sablonos minták.</p>
+      </div>
+      <div class="feature">
+        <h3>Limitált mennyiség</h3>
+        <p>Havonta csak néhány rendelés. Ha lemaradsz, várnod kell.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="renmenet">
+    <h2 class="section-title">Hogyan zajlik a rendelés?</h2>
+    <div class="features">
+      <div class="feature">
+        <h3>1. Kapcsolat</h3>
+        <p>Írsz Instagramon vagy emailben egy ötlettel, referenciával vagy konkrét elképzeléssel.</p>
+      </div>
+      <div class="feature">
+        <h3>2. Egyeztetés</h3>
+        <p>Megbeszéljük a méretet, stílust, határidőt és az árat. Nincs meglepetés.</p>
+      </div>
+      <div class="feature">
+        <h3>3. Készítés</h3>
+        <p>A szőnyeg kézzel készül. Ez idő – és ettől lesz értéke.</p>
+      </div>
+      <div class="feature">
+        <h3>4. Átadás</h3>
+        <p>Amikor elkészül, kapsz egy olyan darabot, ami máshol nem létezik.</p>
+      </div>
+	  <a href="#kapcsolat" class="cta2">Rendelni szerenék</a>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-title">Kinek való – és kinek nem?</h2>
+    <div class="features">
+      <div class="feature">
+        <h3>Neked való</h3>
+        <p>Ha szereted a gamer / anime / geek kultúrát, és fontos, hogy az otthonod tükrözze ezt.</p>
+      </div>
+      <div class="feature">
+        <h3>Nem neked való</h3>
+        <p>Ha az ár az egyetlen szempont, vagy másnapra szeretnél kész terméket.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="limit">
+      <h2 class="section-title">Ez nem mindenkinek szól</h2>
+      <p>
+        Ha olcsó, tucatáru szőnyeget keresel, nem jó helyen jársz.<br />
+        <strong>Ha olyat akarsz, amit máshol nem kapsz meg – üdv itthon.</strong>
+      </p>
+    </div>
+  </section>
+
+  <section id="kapcsolat">
+    <h2 class="section-title">Rendelés / Kapcsolat</h2>
+    <p>Írd meg az elképzelésed Instagramon vagy emailben. Ha belefér az adott hónapba, megcsinálom.</p>
+    <p>
+      <strong>Instagram:</strong> @Mr.Rugs_Hungary<br />
+	  
+      <strong>Email:</strong> mr.rugshungary@gmail.com
+	  
+    </p>
+	<a href="https://www.instagram.com/mr.rugs_hungary/" target="_blank" rel="noopener" class="instagram-btn">Instagram</a>
+  </section>
+
+  <footer>
+    © 2026 Mr. Rugs Hungary – Kézzel készített egyedi szőnyegek
+  </footer>
+   <script>
+ let count = 1;
+const maxCount = 3;
+let intervalId;
+
+function scrollHintAnimation() {
+  if (count >= maxCount) {
+    clearInterval(intervalId);
+    return;
+  }
+
+  const scrollAmount = 30;
+  const duration = 100;
+
+  window.scrollBy({
+    top: scrollAmount,
+    left: 0,
+    behavior: 'smooth'
+  });
+
+  setTimeout(() => {
+    window.scrollBy({
+      top: -scrollAmount,
+      left: 0,
+      behavior: 'smooth'
+    });
+  }, duration + 150);
+
+  count++;
+}
+
+intervalId = setInterval(scrollHintAnimation, 1200);
+
+// Amint a felhasználó elkezd görgetni, megállítjuk az animációt
+function stopScrollHint() {
+  clearInterval(intervalId);
+  window.removeEventListener('scroll', stopScrollHint);
+}
+
+
+  </script>
+</body>
+</html>
